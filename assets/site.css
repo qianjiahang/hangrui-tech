@@ -2404,3 +2404,16 @@ p {
     height: 132px;
   }
 }
+
+/* ---------- 28. 双产品宣传语 ---------- */
+.product__slogan {
+  margin: 18px 0 0;
+  font-family: var(--serif);
+  font-size: clamp(16px, 1.35vw, 18px);
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+}
+.product__slogan + .product__list {
+  margin-top: 14px;
+}
