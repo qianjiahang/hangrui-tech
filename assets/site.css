@@ -1937,6 +1937,10 @@ p {
 }
 .phones img {
   width: 100%;
+  /* 画布规格固定：换图时无论原图多大，都填进同一个框，不会把整行顶歪。
+     机身位置由 tools/phone-align.py 保证，这里是版面兜底。 */
+  aspect-ratio: 476 / 883;
+  object-fit: fill;
   display: block;
 }
 .phones figcaption {
