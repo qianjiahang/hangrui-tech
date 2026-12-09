@@ -1,0 +1,9 @@
+# 开发过程产物，不纳入仓库
+.work/
+
+# 源 PNG（保留压缩后的 og.jpg 即可）
+assets/og.png
+
+# 系统文件
+.DS_Store
+Thumbs.db

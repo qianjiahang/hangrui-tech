@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qianjiahang.github.io/hangrui-tech/sitemap.xml
