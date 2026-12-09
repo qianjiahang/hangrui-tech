@@ -2193,3 +2193,92 @@ p {
     display: none;
   }
 }
+
+/* ---------- 25. 首页餐饮通栏 ---------- */
+.band {
+  background: var(--ink);
+  color: var(--paper);
+  padding-block: clamp(60px, 7.4vw, 106px);
+  position: relative;
+  isolation: isolate;
+}
+.band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(118% 92% at 84% -6%, rgba(242, 239, 231, 0.085), transparent 56%);
+  pointer-events: none;
+}
+.band__in {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  gap: clamp(34px, 5.5vw, 84px);
+  align-items: start;
+}
+.band__h {
+  font-family: var(--serif);
+  font-size: clamp(23px, 2.45vw, 32px);
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+  color: var(--paper);
+  max-width: 17em;
+}
+.band__h em {
+  font-style: normal;
+  color: rgba(242, 239, 231, 0.62);
+}
+.band__sub {
+  margin-top: 22px;
+  max-width: 30em;
+  font-size: 15px;
+  line-height: 1.82;
+  color: rgba(242, 239, 231, 0.8);
+}
+.band__act {
+  margin-top: clamp(26px, 3vw, 34px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.band__facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line-light);
+}
+.band__facts li {
+  display: grid;
+  gap: 6px;
+  padding-block: 19px;
+  border-bottom: 1px solid var(--line-light);
+}
+.band__facts b {
+  font-size: 15.5px;
+  font-weight: 500;
+  color: var(--paper);
+}
+.band__facts span {
+  font-size: 13.5px;
+  line-height: 1.72;
+  color: rgba(242, 239, 231, 0.8);
+}
+@media (max-width: 900px) {
+  .band__in {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(30px, 5vw, 40px);
+  }
+  .band__h,
+  .band__sub {
+    max-width: none;
+  }
+  .band__facts {
+    margin-top: 4px;
+  }
+}
+@media (max-width: 640px) {
+  .band__act .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
