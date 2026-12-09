@@ -2417,3 +2417,36 @@ p {
 .product__slogan + .product__list {
   margin-top: 14px;
 }
+
+/* ---------- 29. 按产品分组的价格表 ---------- */
+.price__group > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding-block: 14px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.price--split > .price__group {
+  display: block;
+  padding-block: 0;
+  border-bottom: 0;
+}
+.price__group + .price__group {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.price__group-t {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  padding-bottom: 10px;
+}
+.price__group-n {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  padding-top: 10px;
+}
