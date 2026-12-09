@@ -4,6 +4,9 @@
 # 源 PNG（保留压缩后的 og.jpg 即可）
 assets/og.png
 
+# 图片处理前的原始备份
+assets/restaurant/_orig/
+
 # 系统文件
 .DS_Store
 Thumbs.db
