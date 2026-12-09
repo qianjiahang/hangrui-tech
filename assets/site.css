@@ -2282,3 +2282,125 @@ p {
     justify-content: center;
   }
 }
+
+/* ---------- 27. 优十小程序 / AI 助手 双产品 ---------- */
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border-block: 1px solid var(--line);
+}
+.product {
+  background: var(--paper);
+  padding: clamp(26px, 3vw, 40px);
+  display: flex;
+  flex-direction: column;
+}
+.product__head {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.product__mark {
+  width: 52px;
+  height: 52px;
+  color: var(--ink);
+}
+.product .tag-n {
+  display: block;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  margin-bottom: 7px;
+}
+.product h3 {
+  font-size: clamp(17px, 1.6vw, 20px);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.product__role {
+  margin-top: 5px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.product__list {
+  list-style: none;
+  margin-top: 18px;
+  display: grid;
+  gap: 9px;
+}
+.product__list li {
+  position: relative;
+  padding-left: 13px;
+  font-size: 13.6px;
+  line-height: 1.72;
+  color: var(--ink-soft);
+}
+.product__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 5px;
+  height: 1px;
+  background: var(--muted);
+}
+.product__trial {
+  margin-top: auto;
+  padding-top: clamp(20px, 2.4vw, 28px);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.product__trial img {
+  flex: 0 0 auto;
+  width: 176px;
+  height: 176px;
+  display: block;
+  background: #fff;
+  border: 1px solid var(--line-soft);
+}
+.product__trial b {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 7px;
+}
+.product__trial span {
+  display: block;
+  font-size: 12.8px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.product__more {
+  margin-top: auto;
+  padding-top: clamp(20px, 2.4vw, 28px);
+}
+@media (max-width: 900px) {
+  .products {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .product__head {
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 14px;
+  }
+  .product__mark {
+    width: 44px;
+    height: 44px;
+  }
+  .product__trial {
+    gap: 16px;
+  }
+  .product__trial img {
+    width: 132px;
+    height: 132px;
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="优十标识">
+  <rect width="64" height="64" fill="none"/>
+  <path d="M27 4h10v19h19v10H37v27H27V33H8V23h19V4z" fill="currentColor"/>
+  <rect x="25" y="25" width="14" height="14" fill="#fff"/>
+  <rect x="29" y="29" width="6" height="6" fill="currentColor"/>
+</svg>
